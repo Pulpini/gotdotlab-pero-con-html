@@ -1,0 +1,79 @@
+
+/* =========================================
+   ESTILOS GLOBALES DE GODOTLAB
+   ========================================= */
+
+/* Variables de colores y estilos principales */
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #F9FAFB;
+  background: #111827;
+
+  --background: #111827;
+  --background-secondary: #172033;
+  --card: #1F2937;
+  --primary: #3B82F6;
+  --secondary: #22C55E;
+  --text: #F9FAFB;
+  --text-muted: #9CA3AF;
+  --border: #374151;
+}
+
+/* Evita diferencias de tamaño entre navegadores */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Desplazamiento suave al pulsar los enlaces del menú */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+/* Estilos generales del documento */
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+}
+
+/* Elimina las restricciones de la plantilla inicial de Vite */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Estilos generales para enlaces y botones */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Selección de texto */
+::selection {
+  background: var(--primary);
+  color: white;
+}
+
+/* Contenedor central reutilizable */
+.container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 600px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+}
